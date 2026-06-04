@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>☬『ＯᎶᎶᎽ』☬ Dark Zone</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#000;
+color:#fff;
+overflow:hidden;
+height:100vh;
+}
+
+#loading{
+position:fixed;
+inset:0;
+background:#000;
+display:flex;
+justify-content:center;
+align-items:center;
+font-size:40px;
+color:red;
+z-index:9999;
+animation:fadeout 4s forwards;
+}
+
+@keyframes fadeout{
+0%,80%{opacity:1;}
+100%{opacity:0;visibility:hidden;}
+}
+
+.bg{
+position:fixed;
+inset:0;
+background:
+radial-gradient(circle at center,
+rgba(255,0,0,.15),
+#000 70%);
+animation:pulse 3s infinite;
+}
+
+@keyframes pulse{
+50%{filter:brightness(1.4);}
+}
+
+.lightning{
+position:fixed;
+inset:0;
+background:white;
+opacity:0;
+animation:flash 7s infinite;
+pointer-events:none;
+}
+
+@keyframes flash{
+96%{opacity:.9;}
+97%{opacity:0;}
+98%{opacity:.5;}
+99%{opacity:0;}
+}
+
+.container{
+position:absolute;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%);
+text-align:center;
+width:90%;
+}
+
+.logo{
+font-size:55px;
+color:#ff0000;
+text-shadow:
+0 0 10px red,
+0 0 25px red,
+0 0 50px red;
+animation:glow 2s infinite alternate;
+}
+
+@keyframes glow{
+from{opacity:.7;}
+to{opacity:1;}
+}
+
+.subtitle{
+margin-top:15px;
+font-size:24px;
+letter-spacing:4px;
+}
+
+.text{
+margin-top:25px;
+font-size:18px;
+line-height:1.8;
+color:#ddd;
+}
+
+.btn{
+display:inline-block;
+margin-top:25px;
+padding:14px 28px;
+border:2px solid red;
+color:white;
+text-decoration:none;
+border-radius:10px;
+box-shadow:0 0 20px red;
+transition:.3s;
+}
+
+.btn:hover{
+transform:scale(1.08);
+}
+
+.music-btn{
+margin-top:15px;
+background:red;
+border:none;
+padding:12px 24px;
+color:white;
+font-size:18px;
+border-radius:10px;
+cursor:pointer;
+}
+
+.smoke{
+position:fixed;
+inset:-50%;
+background:
+radial-gradient(circle,
+rgba(255,255,255,.03),
+transparent 60%);
+animation:smoke 20s linear infinite;
+pointer-events:none;
+}
+
+@keyframes smoke{
+from{transform:translateY(0);}
+to{transform:translateY(-200px);}
+}
+</style>
+</head>
+
+<body>
+
+<div id="loading">
+⚠ ENTERING DARK ZONE ⚠
+</div>
+
+<div class="bg"></div>
+<div class="lightning"></div>
+<div class="smoke"></div>
+
+<audio id="bgmusic" loop>
+<source src="https://files.catbox.moe/9t77g7.mp3" type="audio/mpeg">
+</audio>
+
+<div class="container">
+
+<div class="logo">
+☬『ＯᎶᎶᎽ』☬
+</div>
+
+<div class="subtitle">
+WELCOME TO THE DARK ZONE
+</div>
+
+<div class="text">
+💀 LEGENDS NEVER DIE<br>
+⚔ FIGHTERS NEVER QUIT<br>
+🔥 FEAR NONE<br>
+👑 RULE YOUR OWN WORLD
+</div>
+
+<button class="music-btn" onclick="playMusic()">
+🎵 START MUSIC
+</button>
+
+<br>
+
+<a class="btn"
+href="https://wa.me/message/OLPOIKQWAVFUG1"
+target="_blank">
+💬 CONTACT ON WHATSAPP
+</a>
+
+</div>
+
+<script>
+function playMusic(){
+document.getElementById('bgmusic').play();
+}
+</script>
+
+</body>
+  </html>
